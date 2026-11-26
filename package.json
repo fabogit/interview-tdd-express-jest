@@ -21,7 +21,7 @@
   "keywords": [],
   "license": "ISC",
   "main": "index.ts",
-  "name": "jobinterview_tdd-express-jest",
+  "name": "interview-tdd-express-jest",
   "packageManager": "pnpm@10.6.4",
   "scripts": {
     "build": "tsc --project tsconfig.json",
