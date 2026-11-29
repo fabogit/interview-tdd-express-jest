@@ -1,4 +1,4 @@
-# interview-tdd-express-jest
+# tdd-express-jest
 
 > A Test-Driven Development (TDD) reference microservice implemented with Express.js, TypeScript, and Jest, demonstrating RESTful API route design, query filtering, and automated endpoint verification against an in-memory data store.
 
@@ -8,7 +8,7 @@
 
 ## 📌 Architecture & Overview
 
-`JobInterview_tdd-express-jest` is a lightweight Node.js/TypeScript REST API engineered as a technical interview assessment artifact. It showcases foundational Test-Driven Development (TDD) patterns using Express and Supertest to validate HTTP request lifecycles, query parameter parsing, and CRUD workflows against a fixture-backed in-memory entity store.
+`tdd-express-jest` is a lightweight Node.js/TypeScript REST API engineered as a technical interview assessment artifact. It showcases foundational Test-Driven Development (TDD) patterns using Express and Supertest to validate HTTP request lifecycles, query parameter parsing, and CRUD workflows against a fixture-backed in-memory entity store.
 
 * **Context:** Technical interview live-coding assessment focused on building and testing a RESTful user management microservice following strict red-green-refactor TDD cycles.
 * **Key Patterns:**
@@ -20,7 +20,7 @@
 ### Project Structure
 
 ```
-JobInterview_tdd-express-jest/
+tdd-express-jest/
 ├── data.json           # Fixture dataset seeding the initial in-memory user array
 ├── index.ts            # Application root: Express server, route definitions, and mutation logic
 ├── index.spec.ts       # Jest/Supertest integration test suite
